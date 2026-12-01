@@ -35,7 +35,7 @@
 需要 Python 3.11 以上。
 
 ```bash
-git clone <這個專案的網址>
+git clone https://github.com/FURFURS1234/tw-stock-screener.git
 cd tw-stock-screener
 pip install -r requirements.txt
 ```

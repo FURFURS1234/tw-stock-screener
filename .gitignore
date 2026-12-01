@@ -1,0 +1,20 @@
+# 資料庫與快取（體積大，也不適合再散布 yfinance 的資料）
+data/*
+!data/.gitkeep
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 編輯器 / 系統
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 個人設定
+.env
